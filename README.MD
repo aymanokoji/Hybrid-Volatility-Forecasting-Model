@@ -1,6 +1,6 @@
 # Hybrid Volatility Forecasting Model 
 
-**Chimera** is a quantitative research project designed to forecast the realized volatility of the Nasdaq-100 (QQQ). It implements a hybrid architecture combining **Econometrics (EGARCH)** for baseline estimation and **Machine Learning (XGBoost)** for residual correction.
+Quantitative research project designed to forecast the realized volatility of the Nasdaq-100 (QQQ). It implements a hybrid architecture combining **Econometrics (EGARCH)** for baseline estimation and **Machine Learning (XGBoost)** for residual correction.
 
 > **Objective:** Outperform traditional GARCH models by capturing non-linear market regimes and structural breaks using contextual data (VIX, RSI, Panic spread).
 
