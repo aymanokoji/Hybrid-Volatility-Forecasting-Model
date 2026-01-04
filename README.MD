@@ -4,7 +4,7 @@ Quantitative research project designed to forecast the realized volatility of th
 
 > **Objective:** Outperform traditional GARCH models by capturing non-linear market regimes and structural breaks using contextual data (VIX, RSI, Panic spread).
 
-## 🏗 Architecture
+##  Architecture
 
 The model operates in a two-stage "Base + Correction" framework:
 
@@ -21,7 +21,7 @@ A Gradient Boosting Regressor trained on the **residuals** (errors) of the EGARC
 
 $$\text{Prediction}_{final} = \text{EGARCH}_{base} + \text{XGBoost}_{correction}$$
 
-## 📂 Project Structure
+##  Project Structure
 
 
 ```bash
