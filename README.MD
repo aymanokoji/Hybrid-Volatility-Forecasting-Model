@@ -8,13 +8,13 @@ Quantitative research project designed to forecast the realized volatility of th
 
 The model operates in a two-stage "Base + Correction" framework:
 
-### 1. The Physics Engine (PyTorch)
+### 1. PyTorch
 A custom implementation of **EGARCH(1,1)** (Exponential Generalized Autoregressive Conditional Heteroskedasticity).
-* **Why EGARCH?** Unlike standard GARCH, it models the asymmetry of volatility (leverage effect) : market reacts differently to positive and negative shocks
+* **Unlike standard GARCH, EGARCH models the asymmetry of volatility, the fact that market reacts differently to positive and negative shocks
 * **Implementation:** Fully differentiable variance loop using `torch.autograd` for Maximum Likelihood Estimation (MLE).
 * **Inputs:** Garman-Klass volatility (using high, low, open and close for intraday behavior), VIX Macro, and Return Sign.
 
-### 2. The Corrector (XGBoost)
+### 2. XGBoost corrector
 A Gradient Boosting Regressor trained on the **residuals** (errors) of the EGARCH model.
 * **Goal:** Identify market regimes where the EGARCH model is structurally biased (under/over-estimation).
 * **Features:** Lagged RSI, VIX Panic Spread (High-Close), and Volatility Moving Averages.
